@@ -1,0 +1,57 @@
+@media screen and (min-width: 768px) {
+  .container {
+    max-width: 1280px;
+  }
+.navbar {
+
+  flex-wrap: wrap !important;
+
+ 
+  
+}
+
+  .logo-caption h1 {
+    font-size: 24px;
+  }
+  .logo-caption p {
+    font-size: 12px;
+  }
+  .navbar-collapse {
+  margin-top: 0px;
+  
+      /* flex-grow: 1; 
+    flex-basis: 100%; */
+   
+  }
+  .nav-link button{
+    padding-inline: 20px;
+  
+  }
+  .nav-icon{
+    display: flex !important;
+  }
+  .nav-link button span{
+    display: flex !important;
+}
+.states-card{
+    padding: 20px;
+}
+.states-card span{
+    width: 48px;
+    height: 48px;
+   
+    
+}
+.states-card span i{
+font-size: 16px;
+}
+.status{
+    font-size: 12px;
+
+}
+.status-number{
+    font-size: 24px;
+    
+
+}
+}
